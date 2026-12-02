@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# seus dados pessoais ficam no SEU projeto, nunca aqui / your personal data never goes in this repo
+busca/
+.env
+*.env
+*.pdf

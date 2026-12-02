@@ -1,0 +1,23 @@
+{
+  "name": "claude-job-search",
+  "owner": {
+    "name": "Pedro Nunes",
+    "url": "https://github.com/onunoszz-sudo"
+  },
+  "plugins": [
+    {
+      "name": "busca-de-vagas",
+      "source": "./plugins/busca-de-vagas",
+      "description": "Busca de emprego remoto com o Claude: perfil e criterios, rodada de candidaturas dentro das regras, checagem de retornos (so le), preparacao de entrevista e planilha com painel. O Claude envia candidaturas que passam nos criterios; mensagens e e-mails so com o seu OK.",
+      "version": "0.1.0",
+      "keywords": [
+        "busca de emprego",
+        "candidaturas",
+        "vagas remotas",
+        "entrevista",
+        "linkedin",
+        "planilha"
+      ]
+    }
+  ]
+}
