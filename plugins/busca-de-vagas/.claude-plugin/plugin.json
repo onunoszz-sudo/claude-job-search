@@ -1,7 +1,7 @@
 {
   "name": "busca-de-vagas",
-  "version": "0.1.0",
-  "description": "Busca de emprego remoto com o Claude: criterios, rodada de candidaturas, checagem de retornos, preparacao de entrevista, planilha e painel. Candidaturas dentro dos criterios vao direto; e-mails e mensagens so com o seu OK.",
+  "version": "0.2.0",
+  "description": "Busca de emprego remoto com o Claude: criterios, rodada de candidaturas, checagem de retornos, preparacao de entrevista, planilha, painel e rotinas automaticas. Candidaturas dentro dos criterios vao direto; e-mails e mensagens so com o seu OK.",
   "author": {
     "name": "Pedro Nunes"
   },

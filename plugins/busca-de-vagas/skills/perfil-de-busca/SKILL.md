@@ -45,7 +45,9 @@ campo que o usuário não souber fica como `A PREENCHER` e as skills avisam quan
 ## O que sai
 `busca/perfil.md`, `busca/criterios.md`, `busca/respostas.md`, `busca/regras.md`, mais
 `busca/candidaturas.csv` se você não for usar Google Sheets (veja `planilha-e-painel`).
-Mostre os arquivos ao usuário e peça correções antes de seguir.
+Mostre os arquivos ao usuário e peça correções antes de seguir. Depois ofereça, nesta ordem: montar a planilha
+(`planilha-e-painel`), fazer a primeira rodada juntos (`rodada-de-candidaturas`) e só então automatizar
+(`rotinas-automaticas`).
 
 ## Regras
 - Dados pessoais só em `busca/` e só em formulário. Nunca em planilha, painel ou repositório.

@@ -15,9 +15,12 @@ que mudaria o plano.
    recruiter, hiring, assessment, "next steps", offer, unfortunately, schedule, availability. Ignore
    newsletters, alertas de vaga e promoções (só anote se um alerta traz vaga boa para a próxima rodada).
 3. Abra e leia as relevantes, inclusive threads com mais de uma mensagem (a última pode ser de dias atrás).
-4. Abra as mensagens do LinkedIn e o status das candidaturas lá.
+   Recrutadoras às vezes escrevem do domínio de uma agência parceira, não da empresa: olhe o conteúdo, não só o remetente.
+4. Abra as mensagens do LinkedIn (`linkedin.com/messaging`) e o status das candidaturas em
+   `linkedin.com/jobs-tracker/?stage=applied`. Se a lista vier vazia, clique em "Candidaturas enviadas".
 5. Para cada novidade, atualize a linha da empresa/vaga na planilha: status com data, próxima ação, prazo
-   e a etapa. Não apague nada. Sem dados pessoais.
+   e a etapa. Se mudou de etapa, acrescente uma linha em **Linha do tempo**. Se resolveu uma pendência, marque `Feita`.
+   Não apague nada. Sem dados pessoais.
 6. Convite de entrevista com horário: confira se está na agenda e avise se não estiver. Não crie nem aceite
    eventos sem o usuário pedir.
 

@@ -4,12 +4,15 @@
     "name": "Pedro Nunes",
     "url": "https://github.com/onunoszz-sudo"
   },
+  "metadata": {
+    "description": "Skills do Claude para buscar emprego remoto"
+  },
   "plugins": [
     {
       "name": "busca-de-vagas",
       "source": "./plugins/busca-de-vagas",
-      "description": "Busca de emprego remoto com o Claude: perfil e criterios, rodada de candidaturas dentro das regras, checagem de retornos (so le), preparacao de entrevista e planilha com painel. O Claude envia candidaturas que passam nos criterios; mensagens e e-mails so com o seu OK.",
-      "version": "0.1.0",
+      "description": "Busca de emprego remoto com o Claude: perfil e criterios, rodada de candidaturas dentro das regras, checagem de retornos (so le), preparacao de entrevista, planilha com painel e rotinas automaticas. O Claude envia candidaturas que passam nos criterios; mensagens e e-mails so com o seu OK.",
+      "version": "0.2.0",
       "keywords": [
         "busca de emprego",
         "candidaturas",

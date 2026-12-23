@@ -30,7 +30,11 @@ J Encontrada por · K Valor pedido · L Motivo da perda · M (coluna de apoio, n
   não disse). Sempre com horas por semana e valor mensal.
 - **Canal (coluna N):** `Direto` (empresa-cliente), `Recrutadora` (intermediadora que anuncia vagas de vários clientes), `Volume`
   (plataformas que recebem muitas candidaturas). Serve para saber de onde vêm as conversas.
-- Datas em formato `AAAA-MM-DD` (evita o Sheets confundir dia e mês).
+- Datas em formato `AAAA-MM-DD`, com a coluna em texto sem formatação (evita o Sheets confundir dia e mês).
+- Recusa precisa da palavra "Recusada" na Etapa ou no Motivo; senão o painel conta como "Sem retorno".
+- Não escreva "etapa final" ou "entrevista final" se ela não aconteceu: o painel lê esse texto.
+- Mesma vaga em duas linhas: escreva "Duplicada" no Status da segunda e limpe a Etapa dela.
+- Preencher o Motivo da perda (coluna L) encerra o processo no painel.
 - Nunca coloque telefone, e-mail pessoal ou documentos na planilha.
 
 ## Registrar uma candidatura
@@ -45,14 +49,21 @@ Próxima ação ou Prazo) e sem compromisso futuro vira **Sem retorno**. Se a em
 status com data e o processo reabre.
 
 ## Painel (opcional)
-`painel/index.html` é uma página única que lê a planilha pelo endereço público de leitura do Google
-(gviz). Mostra números gerais, quantos avançaram, processos ativos com filtro, pendências e funil.
+A pasta `painel/` é um site pequeno, feito para o celular, que lê a planilha pelo endereço público de leitura do
+Google (gviz). Três abas: **Hoje** (números do período, o que precisa de você, processos ativos, próximas datas,
+meta da semana), **Processos** (ativos, esperando, encerrados, com busca) e **Funil** (conversão por etapa, por
+canal e tempo médio).
 1. Na planilha: Compartilhar → "Qualquer pessoa com o link pode ver". **Pense antes**: o painel só
    mostra o que está na planilha, e por isso a planilha não deve ter dados pessoais.
-2. Em `painel/index.html`, troque `COLE_AQUI_O_ID_DA_PLANILHA` pelo ID (o trecho entre `/d/` e `/edit` do endereço).
-3. Abra o arquivo no navegador, ou publique de graça (Cloudflare Pages, Netlify, GitHub Pages).
+2. Copie a pasta `painel/` para o seu projeto. No começo de `app.js`, troque `COLE_AQUI_O_ID_DA_PLANILHA` pelo ID (o trecho entre `/d/` e `/edit` do endereço)
+   e ajuste `META_SEMANA`.
+3. Abra `index.html` no navegador, ou publique a pasta de graça (Cloudflare Pages, Netlify, GitHub Pages) e adicione à
+   tela inicial do celular. O arquivo `_headers` pede aos buscadores para não indexar (vale no Cloudflare e no Netlify),
+   mas quem tiver o link consegue abrir.
    Se não quiser deixar a planilha com link público, não use o painel: peça ao Claude um resumo dos
    números na conversa (o painel só lê planilhas com link público).
-4. Crie também as abas **Análise das vagas** e **Projeções**, vazias (só uma linha de cabeçalho). O painel tenta ler as duas e mostra aviso se não existirem.
-5. Na aba **Pendências**, escreva `Você` na coluna Responsável para tarefas suas e `Claude` para o que ele está aguardando. O painel separa as duas listas por isso.
+4. Logos são opcionais: salve a imagem em `painel/logos/` e registre em `LOGOS`, no `app.js`. Sem logo, aparece a inicial.
+   Ao mudar qualquer arquivo de um painel já publicado, troque o nome do cache em `sw.js`; senão o celular segura a versão antiga.
+5. Na aba **Pendências**, escreva `Você` na coluna Responsável para tarefas suas e `Claude` para o que ele está aguardando. O painel só mostra as que não
+   são do Claude. Marque `Feita` ao resolver, senão a lista envelhece.
 6. Etapas e contagens do painel seguem a coluna **Etapa**; mantenha-a atualizada depois de cada call.
